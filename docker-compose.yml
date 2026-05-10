@@ -1,0 +1,6 @@
+services:
+  duo-to-anki:
+    build: .
+    env_file: .env
+    volumes:
+      - ./output:${OUTPUT_DIR}
